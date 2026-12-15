@@ -10,7 +10,15 @@
     "app": "scripts/school.graph.ts"
   },
   "docs": {
-    "generated": ["docs/state/"]
+    "generated": ["docs/state/"],
+    "exempt": [
+      {
+        "path": "docs/roadmap/product-map.md",
+        "reason": "черновик эксперимента трека 30 платформы: карта целиком для обозрения владельцем; форма и разрез решаются по его итогам"
+      }
+    ]
   },
-  "launch": { "done": ["project", "product"] }
+  "launch": {
+    "done": ["project", "product"]
+  }
 }
