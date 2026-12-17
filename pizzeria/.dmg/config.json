@@ -1,0 +1,16 @@
+{
+  "gen": {
+    "domain": "src/platform/domain/{m}",
+    "backend": "src/backend/{m}",
+    "kernel": "src/platform/kernel",
+    "assembly": "src/runners/assembly",
+    "appDef": "src/platform/domain/pizzeria.app.ts"
+  },
+  "graph": {
+    "app": "scripts/pizzeria.graph.ts"
+  },
+  "docs": {
+    "generated": ["docs/state/"]
+  },
+  "launch": { "done": ["project", "product"] }
+}
